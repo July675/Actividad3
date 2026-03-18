@@ -5,12 +5,12 @@ public class Persona {
 	String apellidos;
 	int edad;
 	boolean casado;
-	String numeroDocumentoIdentidad;
+	int numeroDocumentoIdentidad;
 
 	public Persona() {
 	}
 
-	public Persona(String nombre, String apellidos, String numeroDocumentoIdentidad) {
+	public Persona(String nombre, String apellidos, int numeroDocumentoIdentidad) {
 		this.nombre = nombre;
 		this.apellidos = apellidos;
 		this.numeroDocumentoIdentidad = numeroDocumentoIdentidad;
@@ -48,11 +48,11 @@ public class Persona {
 		this.casado = casado;
 	}
 
-	public String getNumeroDocumentoIdentidad() {
+	public int getNumeroDocumentoIdentidad() {
 		return numeroDocumentoIdentidad;
 	}
 
-	public void setNumeroDocumentoIdentidad(String numeroDocumentoIdentidad) {
+	public void setNumeroDocumentoIdentidad(int numeroDocumentoIdentidad) {
 		this.numeroDocumentoIdentidad = numeroDocumentoIdentidad;
 	}
 
